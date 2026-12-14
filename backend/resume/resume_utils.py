@@ -32,7 +32,7 @@ def extract_resume_text(file):
             paragraph.text
             for paragraph in document.paragraphs
         )
-
+        
         return text
 
     else:

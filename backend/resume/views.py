@@ -54,6 +54,7 @@ class UploadResumeView(APIView):
         try:
 
             resume_text = extract_resume_text(uploaded_file)
+            print(resume_text)
 
             if not resume_text.strip():
                 return Response(
@@ -112,7 +113,7 @@ class AnalyzeResumeView(APIView):
             )
 
         try:
-
+            
             result = analyze_resume(resume_text)
 
             return Response({
@@ -120,9 +121,12 @@ class AnalyzeResumeView(APIView):
                 "analysis": result
             })
 
-        except Exception:
+        except Exception as e:
 
+            print("GEMINI API ERROR:", str(e))
+            
             return Response(
-                {"error": "AI analysis failed."},
+                {"error": "AI analysis failed.",
+                 "details": str(e)   },
                 status=status.HTTP_500_INTERNAL_SERVER_ERROR
             )

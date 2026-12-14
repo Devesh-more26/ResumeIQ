@@ -34,7 +34,7 @@ const Login = () => {
 
     return (
         <div className="lg:grid lg:grid-cols-2">
-            <div className="lg:bg-gradient-to-b from-blue-200 via-blue-250 to-blue-300 lg:h-[631px] ">
+            <div className="lg:bg-linear-to-b from-blue-400 via-blue-500 via-blue-600 via-blue-700 to-blue-800 lg:h-[631px] ">
             </div>
             <div className="flex items-center justify-center ">
                 <div className="glass rounded-xl  md:w-[50%] lg:w-[85%]">
@@ -72,7 +72,7 @@ const Login = () => {
                             onChange={(e) => setPassword(e.target.value)}
                         />
                         <button
-                            className="w-full bg-gradient-to-br from-blue-200 via-blue-250 to-blue-300 p-3 rounded-lg text-white cursor-pointer"
+                            className="w-full bg-linear-to-b from-blue-400 via-blue-500 to-blue-600 p-3 rounded-lg text-white cursor-pointer"
                         >Log in</button>
                     </form>
                 </div>

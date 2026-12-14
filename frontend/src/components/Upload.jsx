@@ -1,3 +1,4 @@
+import Markdown from 'react-markdown'
 
 import { useState } from "react";
 
@@ -113,11 +114,9 @@ export default function UploadResume() {
 
     return (
 
-        <div className="h-[500px] bg-gray-100
-                        flex justify-center items-center p-5">
+        <div className="flex justify-center items-center p-5">
 
-            <div className="bg-white w-full max-w-2xl
-                            rounded-2xl shadow-lg p-8">
+            <div className="bg-white w-full max-w-2xl rounded-2xl shadow-lg p-8">
 
                 <h1 className="text-3xl font-bold text-gray-800">
                     AI Resume Analyzer
@@ -252,7 +251,7 @@ export default function UploadResume() {
                 {analysis && (
 
                     <div className="mt-8 p-6 bg-gray-50
-                                    border rounded-xl">
+                                    border rounded-xl overflow-auto">
 
                         <h2 className="text-2xl font-bold text-gray-800">
                             AI Analysis Results
@@ -260,7 +259,7 @@ export default function UploadResume() {
 
                         <div className="mt-5 whitespace-pre-wrap
                                         text-gray-700 leading-7">
-                            {analysis}
+                            <Markdown>{analysis}</Markdown>
                         </div>
 
                     </div>

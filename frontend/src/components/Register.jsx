@@ -49,7 +49,6 @@ const Register = () => {
     return (
         <div className="lg:grid lg:grid-cols-2 lg:gap-0">
             <div className="flex items-center justify-center">
-                {/* <div className="animate-blob top-0 left-0 right-0 bottom-0 w-[20rem] h-[20rem] absolute rounded-full blur-3xl bg-blue-100 "></div> */}
                 <div className="glass rounded-xl md:w-[50%] lg:w-[85%]">
                     <form
                         onSubmit={handleSubmit}
@@ -93,12 +92,12 @@ const Register = () => {
                             onChange={(e) => setPassword(e.target.value)}
                         />
                         <button
-                            className="w-full bg-gradient-to-br from-blue-200 via-blue-250 to-blue-300 p-3 rounded-lg text-white cursor-pointer"
+                            className="w-full bg-linear-to-b from-blue-400 via-blue-500 to-blue-600 p-3 rounded-lg text-white cursor-pointer"
                         >Create account</button>
                     </form>
                 </div>
             </div>
-            <div className="lg:bg-gradient-to-b from-blue-200 via-blue-250 to-blue-300 lg:h-[631px]  ">
+            <div className="lg:bg-linear-to-b from-blue-400 via-blue-500 via-blue-600 via-blue-700 to-blue-800 lg:h-[631px]  ">
 
             </div>
         </div>
